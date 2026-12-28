@@ -2594,3 +2594,264 @@ h1,h2,h3,.intro-heading,.section-heading,.childhood-title,.way-title,
 .music-player :is(.music-title,.music-status,.music-mute-btn) { color: #F0CDBB !important; }
 .music-toggle-btn { background: #805466 !important; color: #F0CDBB !important; border-color: #D6AD68 !important; }
 .night-star { background: #F0CDBB !important; box-shadow: 0 0 12px rgba(214,173,104,.75) !important; }
+
+
+/* =========================================================
+   VIDHARSHANA — ROMANTIC MOBILE-FIRST VISUAL PASS
+   Visual-only overrides: preserve content, fonts and behaviour.
+   ========================================================= */
+:root {
+  --bg-primary: #F8C8D8 !important;
+  --bg-secondary: #FFF0F5 !important;
+  --bg-tertiary: #E8A0BF !important;
+  --accent-gold: #D4AF85 !important;
+  --text-primary: #63384B !important;
+  --accent-bronze: #A94F70 !important;
+  --color-bg: #F8C8D8 !important;
+  --color-wine-bg: #FFF0F5 !important;
+  --color-wine: #E8A0BF !important;
+  --color-burgundy: #A94F70 !important;
+  --color-burgundy-deep: #85445F !important;
+  --color-gold: #D4AF85 !important;
+  --color-gold-bronze: #A94F70 !important;
+  --color-ivory: #63384B !important;
+  --color-ivory-muted: rgba(99,56,75,.82) !important;
+  --color-ivory-subtle: rgba(99,56,75,.64) !important;
+  --shadow-cinema: 0 22px 60px -24px rgba(119,62,87,.22) !important;
+  --shadow-gold-glow: 0 0 34px -12px rgba(212,175,133,.36) !important;
+}
+html, body, #root, main, .cinema-shell {
+  color-scheme: light !important;
+  background: #FFF0F5 !important;
+  color: #63384B !important;
+}
+.cinema-shell {
+  background:
+    radial-gradient(ellipse at 12% 8%, rgba(248,200,216,.88), transparent 38%),
+    radial-gradient(ellipse at 88% 28%, rgba(232,160,191,.32), transparent 36%),
+    linear-gradient(145deg,#FFF0F5 0%,#FFFAF5 48%,#F8C8D8 100%) !important;
+}
+.opening-section,.surprise-section,.childhood-section,.way-section,
+.our-story-section,.cubic-section,.cubic-section.is-immersive,.finale-night-section {
+  color: #63384B !important;
+  border-color: rgba(169,79,112,.20) !important;
+  background-color: transparent !important;
+}
+.opening-section {
+  background:
+    radial-gradient(ellipse at 50% 34%,rgba(255,250,245,.96) 0%,rgba(248,200,216,.72) 36%,transparent 72%),
+    linear-gradient(145deg,#F8C8D8 0%,#FFF0F5 58%,#FFFAF5 100%) !important;
+}
+.surprise-section {
+  background:
+    radial-gradient(ellipse at 50% 44%,rgba(255,250,245,.76),transparent 68%),
+    linear-gradient(160deg,#F8C8D8 0%,#FFF0F5 58%,#E8A0BF 100%) !important;
+}
+.childhood-section {
+  background:
+    radial-gradient(ellipse at 50% 42%,rgba(255,250,245,.78),transparent 70%),
+    linear-gradient(145deg,#FFF0F5 0%,#F8C8D8 58%,#F2B7CA 100%) !important;
+}
+.way-section {
+  background:
+    radial-gradient(ellipse at 50% 40%,rgba(255,250,245,.72),transparent 68%),
+    linear-gradient(145deg,#F8C8D8 0%,#FFF0F5 54%,#E8A0BF 100%) !important;
+}
+.our-story-section,.our-story-section .story-backdrop {
+  background:
+    radial-gradient(ellipse at 50% 44%,rgba(255,250,245,.72),transparent 68%),
+    linear-gradient(160deg,#FFF0F5 0%,#F8C8D8 56%,#E8A0BF 100%) !important;
+}
+.cubic-section,.cubic-section.is-immersive {
+  background:
+    radial-gradient(ellipse at 50% 42%,rgba(212,175,133,.22),transparent 66%),
+    linear-gradient(145deg,#FFF0F5 0%,#F8C8D8 58%,#FFFAF5 100%) !important;
+}
+.finale-night-section {
+  background:
+    radial-gradient(ellipse at 50% 28%,rgba(212,175,133,.26),transparent 60%),
+    linear-gradient(160deg,#A94F70 0%,#85445F 52%,#63384B 100%) !important;
+}
+.cinema-lighting,.surprise-lighting,.vintage-lighting,.way-ambient-lighting,
+.story-backdrop,.cubic-ambient-lighting {
+  background: radial-gradient(ellipse at 50% 42%,rgba(255,250,245,.34),transparent 68%) !important;
+}
+h1,h2,h3,.intro-heading,.section-heading,.childhood-title,.way-heading,
+.story-title,.cubic-title,.finale-night-heading {
+  color: #63384B !important;
+}
+.intro-label,.section-eyebrow,.vintage-eyebrow,.childhood-counter,
+.intro-name,.intro-rule,.finale-night-signature,.finale-tamil-signature {
+  color: #A94F70 !important;
+}
+.intro-supporting,.envelope-prompt,.finale-night-message,
+.way-subtitle,.story-subtitle {
+  color: rgba(99,56,75,.84) !important;
+}
+.btn-gold-outline,.btn-wine-outline,.btn-vintage-outline {
+  color: #85445F !important;
+  background: rgba(255,250,245,.78) !important;
+  border: 1px solid #D4AF85 !important;
+  box-shadow: 0 8px 24px rgba(169,79,112,.12) !important;
+}
+.btn-gold-outline:hover,.btn-wine-outline:hover,.btn-vintage-outline:hover {
+  color: #63384B !important;
+  background: #F8C8D8 !important;
+}
+.childhood-frame,.solo-memory-frame,.story-memory-frame,.cubic-photo-frame {
+  background: linear-gradient(145deg,#FFFAF5 0%,#FFF0F5 100%) !important;
+  border: 1px solid rgba(169,79,112,.28) !important;
+  box-shadow: 0 16px 42px rgba(99,56,75,.16) !important;
+}
+.envelope-pocket-back {
+  background: linear-gradient(145deg,#FFFAF5 0%,#F8C8D8 58%,#E8A0BF 100%) !important;
+  border-color: rgba(212,175,133,.76) !important;
+  box-shadow: 0 18px 48px rgba(99,56,75,.18) !important;
+}
+.envelope-fold-left { background: linear-gradient(125deg,#E8A0BF,#D887A8) !important; }
+.envelope-fold-right { background: linear-gradient(235deg,#F8C8D8,#E8A0BF) !important; }
+.envelope-fold-bottom { background: linear-gradient(0deg,#FFF0F5,#FFFAF5) !important; }
+.envelope-flap-face { background: linear-gradient(180deg,#FFFAF5,#F8C8D8) !important; }
+.revealed-card {
+  background: linear-gradient(150deg,#FFFAF5 0%,#FFF0F5 100%) !important;
+  color: #63384B !important;
+  border-color: rgba(212,175,133,.72) !important;
+  box-shadow: 0 18px 48px rgba(99,56,75,.16) !important;
+}
+.revealed-card :is(h1,h2,h3,p,span) { color: #63384B !important; }
+.finale-night-inner {
+  background: linear-gradient(150deg,rgba(255,250,245,.97),rgba(248,200,216,.98)) !important;
+  border: 1px solid rgba(212,175,133,.82) !important;
+  box-shadow: 0 20px 54px rgba(30,16,28,.24) !important;
+}
+.finale-night-heading,.finale-night-message { color: #63384B !important; }
+.finale-night-signature,.finale-tamil-signature { color: #A94F70 !important; text-shadow: none !important; }
+.finale-gold-line { background: linear-gradient(90deg,transparent,#D4AF85,#FFF0F5,#D4AF85,transparent) !important; }
+.music-player {
+  background: rgba(99,56,75,.96) !important;
+  border: 1px solid rgba(212,175,133,.72) !important;
+  box-shadow: 0 12px 34px rgba(70,35,53,.24) !important;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+.music-player :is(.music-title,.music-status,.music-mute-btn) { color: #FFFAF5 !important; }
+.music-toggle-btn { background: #A94F70 !important; color: #FFFAF5 !important; border-color: #D4AF85 !important; }
+.night-star { background: #FFFAF5 !important; box-shadow: 0 0 12px rgba(212,175,133,.75) !important; }
+
+/* Tablet and phone layout: predictable widths, balanced spacing, safe-area support. */
+@media (max-width: 760px) {
+  .opening-section,.surprise-section,.childhood-section,.way-section,
+  .our-story-section,.cubic-section,.finale-night-section {
+    min-block-size: 100svh;
+    min-block-size: 100dvh;
+    padding: clamp(4.5rem,9vh,6rem) 1.15rem calc(6.5rem + env(safe-area-inset-bottom));
+  }
+  .intro-container,.surprise-inner,.childhood-inner,.way-inner,.story-shell,.cubic-inner {
+    inline-size: 100%;
+    max-inline-size: 34rem;
+    gap: 1.15rem;
+  }
+  .intro-heading { max-inline-size: 17ch; font-size: clamp(2rem,8vw,3.1rem); }
+  .intro-name { font-size: clamp(3.2rem,14vw,5rem); }
+  .intro-label,.section-eyebrow,.vintage-eyebrow,.story-eyebrow {
+    letter-spacing: .2em;
+    text-indent: .2em;
+  }
+  .section-heading,.childhood-title,.way-heading,.story-title {
+    font-size: clamp(1.75rem,7vw,2.55rem);
+    letter-spacing: .07em;
+    text-indent: 0;
+    line-height: 1.15;
+  }
+  .childhood-stage,.way-stage {
+    min-block-size: 0;
+    inline-size: 100%;
+    padding-block: .25rem;
+  }
+  .childhood-scene,.way-scene { gap: 1rem; inline-size: 100%; }
+  .childhood-frame,.solo-memory-frame,.story-memory-frame,.cubic-photo-frame {
+    max-inline-size: min(100%, 34rem);
+    padding: .45rem;
+    border-radius: 8px;
+  }
+  .childhood-image,.solo-memory-image,.story-memory-image {
+    display: block;
+    max-inline-size: 100%;
+    max-block-size: min(48svh, 28rem);
+    inline-size: auto;
+    block-size: auto;
+    object-fit: contain;
+  }
+  .childhood-dialogue-box,.way-dialogue-box,.story-dialogue-box {
+    inline-size: 100%;
+    max-inline-size: 32rem;
+    padding-inline: .15rem;
+  }
+  .childhood-action-slot,.way-continue-btn,.story-continue-slot,.story-final-actions,.finale-actions {
+    inline-size: 100%;
+  }
+  .childhood-continue-btn,.way-continue-btn,.story-continue-btn,.story-chapter-btn,
+  .cubic-trigger-btn,.cubic-finale-btn,.finale-actions .btn-gold-outline,
+  .childhood-action-slot .btn-vintage-outline,.way-continue-btn {
+    min-block-size: 3.15rem;
+    max-inline-size: 100%;
+    padding: .85rem 1.15rem;
+    justify-content: center;
+    white-space: normal;
+    text-align: center;
+    letter-spacing: .12em;
+  }
+  .story-header {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-block-end: .8rem;
+  }
+  .story-header-main { align-items: center; text-align: center; }
+  .story-stage { min-block-size: 0; inline-size: 100%; }
+  .story-final-stage { inline-size: 100%; gap: 1rem; }
+  .story-stage-frame { inline-size: 100%; display: flex; justify-content: center; }
+  .story-memory-frame.is-landscape { max-inline-size: 100%; }
+  .cubic-visual-viewport { inline-size: 100%; block-size: min(52svh, 27rem); }
+  .cubic-webgl-stage,.cubic-canvas-layer { inline-size: 100%; max-inline-size: 100%; }
+  .cubic-complete-image { max-inline-size: 100%; max-block-size: min(48svh,28rem); object-fit: contain; }
+  .cubic-intro-card,.cubic-promise-inner { inline-size: 100%; max-inline-size: 34rem; padding-inline: .25rem; text-align: center; }
+  .finale-night-inner { inline-size: 100%; max-inline-size: 34rem; padding: clamp(2rem,7vw,3rem) clamp(1.25rem,5vw,2rem); }
+  .finale-night-heading { font-size: clamp(2.15rem,9vw,3.5rem); line-height: 1.08; }
+  .finale-night-message { max-inline-size: 34ch; }
+  .music-player {
+    inset-inline: .7rem;
+    inset-block-end: max(.65rem,env(safe-area-inset-bottom));
+    inline-size: auto;
+    max-inline-size: none;
+    min-block-size: 3.8rem;
+    padding: .55rem .7rem;
+    gap: .55rem;
+  }
+  .music-info { min-inline-size: 0; flex: 1 1 auto; }
+  .music-title { display: block; max-inline-size: 42vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .music-status { font-size: .68rem; }
+  .music-volume-controls { gap: .3rem; }
+  .music-slider { inline-size: 3.4rem; }
+}
+@media (max-width: 420px) {
+  .opening-section,.surprise-section,.childhood-section,.way-section,
+  .our-story-section,.cubic-section,.finale-night-section {
+    padding-inline: .9rem;
+  }
+  .intro-supporting,.way-subtitle,.story-subtitle { font-size: .96rem; }
+  .childhood-image,.solo-memory-image,.story-memory-image {
+    max-block-size: 44svh;
+  }
+  .childhood-dialogue,.way-dialogue,.story-dialogue { font-size: .98rem; line-height: 1.6; }
+  .envelope-wrapper { inline-size: min(100%,20rem); }
+  .music-player { inset-inline: .55rem; gap: .4rem; padding-inline: .55rem; }
+  .music-toggle-btn { inline-size: 2.55rem; block-size: 2.55rem; flex: 0 0 auto; }
+  .music-title { max-inline-size: 36vw; }
+  .music-slider { inline-size: 2.7rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  .light-particle,.vintage-particle,.night-star { animation: none !important; }
+  *,*::before,*::after { scroll-behavior: auto !important; }
+}
