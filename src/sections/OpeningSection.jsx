@@ -1,6 +1,7 @@
 import { useReducedMotion } from 'framer-motion';
 import { Intro } from '../components/Intro';
 import '../styles/romantic-reveal.css';
+import { RosePetalFall } from '../components/RosePetalFall';
 
 const LIGHT_PARTICLES = [
   { id: 1, left: '14%', top: '24%', size: 4, duration: 9, delay: 0 },
@@ -80,23 +81,7 @@ export function OpeningSection({ content, onOpenSurprise }) {
               />
             ))}
           </div>
-          <div className="rose-petal-layer" aria-hidden="true">
-            {PETALS.map((petal) => (
-              <span
-                key={petal.id}
-                className="rose-petal"
-                style={{
-                  left: petal.left,
-                  width: petal.size,
-                  height: petal.size * 1.55,
-                  animationDelay: petal.delay,
-                  animationDuration: petal.duration,
-                  '--petal-rotation': petal.rotate,
-                }}
-              />
-            ))}
-          </div>
-          <ForeverHands />
+          <RosePetalFall className="opening-petals" />
         </>
       )}
 
