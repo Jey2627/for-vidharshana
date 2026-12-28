@@ -90,7 +90,6 @@ export function Envelope({ content, onLetsBegin }) {
                   transition={{ duration: 0.35, ease: 'easeOut' }}
                 >
                   <span className="wax-seal-monogram">{content.sealInitial}</span>
-                  <span className="wax-seal-heart" aria-hidden="true">♡</span>
                 </motion.div>
               </div>
             </motion.button>
