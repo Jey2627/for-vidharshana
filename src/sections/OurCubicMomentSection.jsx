@@ -1,6 +1,7 @@
 import { Suspense, lazy, useCallback, useEffect, useState } from 'react';
 import { AnimatePresence, motion as Motion, useReducedMotion } from 'framer-motion';
 import { ArrowDown } from 'lucide-react';
+import { RosePetalFall } from '../components/RosePetalFall';
 
 const loadCubicPhotoAssembler = () => import('../components/CubicPhotoAssembler');
 const CubicPhotoAssembler = lazy(() =>
@@ -66,6 +67,7 @@ export function OurCubicMomentSection({ content, onContinueToFinale }) {
       aria-labelledby="cubic-moment-heading"
     >
       <div className="cubic-ambient-lighting" aria-hidden="true" />
+      {!prefersReducedMotion && <RosePetalFall className="cubic-petals" />}
 
       {!prefersReducedMotion && (
         <div className="light-particles-layer" aria-hidden="true">
