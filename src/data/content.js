@@ -283,10 +283,9 @@ export const siteContent = {
   },
 
   music: {
-    trackTitle: 'Midnight Waltz',
-    // Drop a soundtrack into src/assets/audio/ (picked up automatically)
-    // or place a file in public/assets/audio/soundtrack.mp3 and set src below.
-    src: firstBundledTrack,
+    // Opening-only birthday theme. Chapter-specific tracks below remain unchanged.
+    trackTitle: 'Remo Birthday Theme',
+    src: '/assets/audio/remo-birthday-opening.mp3',
     defaultVolume: 0.6,
     fadeDurationMs: 1200,
   },
