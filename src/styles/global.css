@@ -2293,3 +2293,106 @@ main {
 .opening-section .light-particles-layer {
   filter: none !important;
 }
+
+
+/* FINAL BLUSH PINK + CHAMPAGNE CREAM THEME */
+:root {
+  color-scheme: light;
+  --bg-primary: #FFF8F0 !important;
+  --bg-secondary: #F5E8D8 !important;
+  --bg-tertiary: #F4DCE2 !important;
+  --accent-gold: #C6A46A !important;
+  --text-primary: #493832 !important;
+  --accent-bronze: #B98278 !important;
+
+  --color-bg: #FFF8F0 !important;
+  --color-wine-bg: #F5E8D8 !important;
+  --color-wine: #F4DCE2 !important;
+  --color-burgundy: #F4DCE2 !important;
+  --color-burgundy-deep: #F5E8D8 !important;
+  --color-gold: #C6A46A !important;
+  --color-gold-bronze: #B98278 !important;
+  --color-gold-soft: rgba(198, 164, 106, 0.26) !important;
+  --color-gold-hairline: rgba(198, 164, 106, 0.30) !important;
+  --color-bronze-hairline: rgba(185, 130, 120, 0.28) !important;
+  --color-ivory: #493832 !important;
+  --color-ivory-muted: rgba(73, 56, 50, 0.78) !important;
+  --color-ivory-subtle: rgba(73, 56, 50, 0.58) !important;
+}
+
+html, body, #root, .cinema-shell, main {
+  color-scheme: light !important;
+  background-color: #FFF8F0 !important;
+  color: #493832 !important;
+}
+
+.opening-section,
+.surprise-section,
+.childhood-section,
+.way-section,
+.our-story-section,
+.cubic-section,
+.cubic-section.is-immersive,
+.finale-night-section {
+  background-color: #FFF8F0 !important;
+  color: #493832 !important;
+}
+
+/* Opening: airy cream with a soft blush halo. */
+.opening-section {
+  background-image:
+    radial-gradient(ellipse at 50% 42%, rgba(244, 220, 226, 0.92) 0%, rgba(244, 220, 226, 0.34) 38%, transparent 72%),
+    linear-gradient(145deg, #FFF8F0 0%, #F8EEE5 55%, #F5E8D8 100%) !important;
+}
+.opening-section .cinema-lighting {
+  background:
+    radial-gradient(ellipse at 50% 44%, rgba(217, 166, 176, 0.22) 0%, rgba(198, 164, 106, 0.10) 42%, transparent 76%) !important;
+  opacity: 1 !important;
+  mix-blend-mode: normal !important;
+}
+
+/* Envelope: warm champagne cream with blush accents. */
+.surprise-section {
+  background-image:
+    radial-gradient(ellipse at 50% 46%, rgba(244, 220, 226, 0.88) 0%, transparent 66%),
+    linear-gradient(180deg, #FFF8F0 0%, #F5E8D8 100%) !important;
+}
+
+/* Childhood: soft nostalgic cream and gentle rose tint. */
+.childhood-section {
+  background-image:
+    radial-gradient(ellipse at 50% 45%, rgba(244, 220, 226, 0.72) 0%, transparent 68%),
+    linear-gradient(180deg, #FFF8F0 0%, #F5EBDD 52%, #F8EEE5 100%) !important;
+}
+
+/* Solo portraits: blush pink fading into warm ivory. */
+.way-section {
+  background-image:
+    radial-gradient(ellipse at 50% 42%, rgba(244, 220, 226, 0.78) 0%, transparent 68%),
+    linear-gradient(135deg, #F8EEE9 0%, #FFF8F0 52%, #F5E8D8 100%) !important;
+}
+
+/* Couple memories: elegant cream with restrained dusty-rose glow. */
+.our-story-section,
+.our-story-section .story-backdrop {
+  background:
+    radial-gradient(ellipse at 50% 44%, rgba(217, 166, 176, 0.20) 0%, transparent 66%),
+    linear-gradient(180deg, #FFF8F0 0%, #F7ECE3 55%, #F5E8D8 100%) !important;
+}
+
+/* Cubic photo reveal: clean cream stage with rose-gold ambience. */
+.cubic-section,
+.cubic-section.is-immersive {
+  background-image:
+    radial-gradient(ellipse at 50% 42%, rgba(244, 220, 226, 0.72) 0%, transparent 66%),
+    linear-gradient(180deg, #FFF8F0 0%, #F5E8D8 100%) !important;
+}
+
+/* Finale: dreamy pastel-pink evening, not a dark night theme. */
+.finale-night-section {
+  background-image:
+    radial-gradient(ellipse at 50% 32%, rgba(244, 220, 226, 0.95) 0%, rgba(217, 166, 176, 0.28) 42%, transparent 72%),
+    linear-gradient(180deg, #F4DCE2 0%, #FFF1E8 52%, #F5E8D8 100%) !important;
+}
+
+/* Preserve existing font families, sizes, weights, spacing and animations. */
