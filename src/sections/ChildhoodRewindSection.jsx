@@ -1,5 +1,5 @@
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
-import { ArrowDown, ArrowRight, RotateCcw } from 'lucide-react';
+import { ArrowDown, ArrowRight } from 'lucide-react';
 import { useCallback, useEffect, useState } from 'react';
 import { ChildhoodPhotoFrame } from '../components/ChildhoodPhotoFrame';
 import { DialogueLine } from '../components/DialogueLine';
@@ -17,7 +17,6 @@ export function ChildhoodRewindSection({ content, onContinueToStory }) {
   const prefersReducedMotion = useReducedMotion();
   const [stepIndex, setStepIndex] = useState(0); // 0, 1, 2 = photos; 3 = final transition
   const [dialogueDone, setDialogueDone] = useState(false);
-  const [replayCount, setReplayCount] = useState(0);
   const [finaleStage, setFinaleStage] = useState(0);
 
   const totalPhotos = content.photos.length;
@@ -66,13 +65,6 @@ export function ChildhoodRewindSection({ content, onContinueToStory }) {
     setStepIndex((prev) => Math.min(prev + 1, totalPhotos));
   };
 
-  const handleReplay = () => {
-    setDialogueDone(false);
-    setFinaleStage(0);
-    setStepIndex(0);
-    setReplayCount((c) => c + 1);
-  };
-
   return (
     <section
       id="little-vidhu"
@@ -116,16 +108,6 @@ export function ChildhoodRewindSection({ content, onContinueToStory }) {
               >
                 0{stepIndex + 1} / 0{totalPhotos}
               </span>
-              {stepIndex > 0 && (
-                <button
-                  type="button"
-                  className="vintage-link-btn"
-                  onClick={handleReplay}
-                >
-                  <RotateCcw size={12} aria-hidden="true" />
-                  <span>{content.replayLabel}</span>
-                </button>
-              )}
             </div>
           )}
         </header>
@@ -134,7 +116,7 @@ export function ChildhoodRewindSection({ content, onContinueToStory }) {
           <AnimatePresence mode="wait">
             {!isFinale && currentPhoto ? (
               <motion.div
-                key={`${currentPhoto.id}-${replayCount}`}
+                key={currentPhoto.id}
                 className="childhood-scene"
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
@@ -145,7 +127,7 @@ export function ChildhoodRewindSection({ content, onContinueToStory }) {
 
                 <div className="childhood-dialogue-box">
                   <DialogueLine
-                    key={`dialogue-${currentPhoto.id}-${replayCount}`}
+                    key={`dialogue-${currentPhoto.id}`}
                     photo={currentPhoto}
                     onComplete={handleDialogueComplete}
                   />
@@ -229,14 +211,6 @@ export function ChildhoodRewindSection({ content, onContinueToStory }) {
                         >
                           <span>{content.finalTransition.nextChapterCta}</span>
                           <ArrowDown size={14} aria-hidden="true" />
-                        </button>
-                        <button
-                          type="button"
-                          className="vintage-link-btn"
-                          onClick={handleReplay}
-                        >
-                          <RotateCcw size={13} aria-hidden="true" />
-                          <span>{content.finalTransition.replayLabel}</span>
                         </button>
                       </div>
                     </motion.div>
