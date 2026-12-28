@@ -33,7 +33,6 @@ export const siteContent = {
     eyebrow: 'CHAPTER 01 · BEFORE OUR STORY BEGAN...',
     title: 'LITTLE VIDHU',
     continueLabel: 'CONTINUE',
-    replayLabel: 'Replay',
     music: {
       id: 'chapter-01',
       src: '/assets/audio/chapter-01-little-vidhu.mp3',
@@ -82,7 +81,6 @@ export const siteContent = {
       nextChapterEyebrow: 'NEXT · CHAPTER 02',
       nextChapterTitle: 'THE WAY I SEE YOU',
       nextChapterCta: 'Enter Chapter 02',
-      replayLabel: 'Replay Childhood Rewind',
     },
   },
 
@@ -91,7 +89,6 @@ export const siteContent = {
     heading: 'OUR STORY',
     subtitle: 'Two hearts, one journey, countless memories...',
     continueLabel: 'Continue →',
-    replayLabel: 'Replay',
     music: {
       id: 'chapter-03',
       src: '/assets/audio/chapter-03-our-story.mp3',
@@ -167,7 +164,6 @@ export const siteContent = {
       nextChapterEyebrow: 'NEXT · CHAPTER 04',
       nextChapterTitle: 'OUR CUBIC MOMENT',
       ctaLabel: 'Continue →',
-      replayLabel: 'Replay Our Story',
     },
   },
 
@@ -200,7 +196,6 @@ export const siteContent = {
     title: 'THE WAY I SEE YOU',
     subtitle: 'Five little things I adore about you...',
     continueLabel: 'Continue →',
-    replayLabel: 'Replay',
     music: {
       id: 'chapter-02',
       src: '/assets/audio/chapter-02-the-way-i-see-you.mp3',
@@ -275,7 +270,6 @@ export const siteContent = {
       nextChapterEyebrow: 'NEXT · CHAPTER 03',
       nextChapterTitle: 'OUR STORY',
       nextCtaLabel: 'Enter Our Story',
-      replayLabel: 'Replay Chapter',
     },
   },
 
