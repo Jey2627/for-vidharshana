@@ -1,0 +1,49 @@
+/* Exact envelope reference: blush folds, ivory flap and champagne seal with pink V. */
+#envelope-reveal .envelope-wrapper { inline-size:min(100%,35rem) !important; aspect-ratio:1.48/1; }
+#envelope-reveal .envelope-pocket-back {
+  background:linear-gradient(180deg,#fffaf4 0%,#f5e7da 100%) !important;
+  border:1px solid #d8c39b !important; border-radius:5px !important;
+  box-shadow:0 18px 36px rgba(119,75,83,.16),inset 0 0 0 1px rgba(255,255,255,.78) !important;
+}
+#envelope-reveal .envelope-pocket-back::before { inset:.48rem !important; border:1px solid rgba(190,157,111,.3) !important; }
+#envelope-reveal .envelope-fold-left {
+  background:linear-gradient(135deg,#e9cbd2,#dfb7c1) !important;
+  clip-path:polygon(0 0,52% 52%,0 100%) !important;
+}
+#envelope-reveal .envelope-fold-right {
+  background:linear-gradient(225deg,#e9cbd2,#dfb7c1) !important;
+  clip-path:polygon(100% 0,48% 52%,100% 100%) !important;
+}
+#envelope-reveal .envelope-fold-bottom {
+  background:linear-gradient(180deg,#fff8ef,#f3e5d8) !important;
+  clip-path:polygon(0 100%,50% 43%,100% 100%) !important;
+}
+#envelope-reveal .envelope-flap { block-size:56% !important; }
+#envelope-reveal .envelope-flap-face {
+  background:linear-gradient(180deg,#fffaf3,#f7ece2) !important;
+  clip-path:polygon(0 0,100% 0,50% 100%) !important;
+  border:0 !important; box-shadow:none !important;
+}
+#envelope-reveal .envelope-flap-face::after {
+  background:linear-gradient(135deg,rgba(255,255,255,.22),rgba(190,157,111,.72)) !important;
+  clip-path:polygon(0 0,100% 0,50% 100%,49.4% 97%,98.5% 1.5%,1.5% 1.5%) !important;
+}
+#envelope-reveal .wax-seal-crest {
+  inline-size:4.35rem !important; block-size:4.35rem !important;
+  display:grid !important; place-items:center !important; gap:0 !important;
+  background:radial-gradient(circle at 30% 24%,#fff0c9 0%,#e8cc8e 48%,#c6a76b 100%) !important;
+  border:1px solid rgba(255,250,232,.95) !important;
+  box-shadow:0 8px 20px rgba(85,62,43,.28),inset 0 1px 4px rgba(255,255,255,.75),inset 0 -3px 6px rgba(128,92,48,.18) !important;
+}
+#envelope-reveal .wax-seal-monogram {
+  display:block !important; color:#df79a5 !important;
+  font-family:var(--font-script) !important; font-size:2.2rem !important;
+  font-style:normal !important; line-height:1 !important;
+  text-shadow:0 1px 1px rgba(255,255,255,.5) !important;
+  transform:translateY(-1px) !important;
+}
+#envelope-reveal .envelope-prompt { color:#765b64 !important; letter-spacing:.22em !important; }
+@media(max-width:600px) {
+  #envelope-reveal .envelope-wrapper { inline-size:min(100%,29rem) !important; }
+  #envelope-reveal .wax-seal-crest { inline-size:3.9rem !important; block-size:3.9rem !important; }
+}
