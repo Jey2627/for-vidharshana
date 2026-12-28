@@ -2455,3 +2455,142 @@ html, body, #root, .cinema-shell, main {
   background: linear-gradient(90deg, transparent 0%, #C6A46A 25%, #E8CFA0 50%, #C6A46A 75%, transparent 100%) !important;
   box-shadow: 0 0 14px rgba(198, 164, 106, 0.2) !important;
 }
+
+
+ 
+/* FINAL APPROVED THEME — ROSE GARDEN */
+:root {
+  color-scheme: light !important;
+  --bg-primary: #D99A9E !important;
+  --bg-secondary: #E8B8B5 !important;
+  --bg-tertiary: #B96C7A !important;
+  --accent-gold: #D6AD68 !important;
+  --text-primary: #482D3A !important;
+  --accent-bronze: #805466 !important;
+  --color-bg: #D99A9E !important;
+  --color-wine-bg: #E8B8B5 !important;
+  --color-wine: #B96C7A !important;
+  --color-burgundy: #805466 !important;
+  --color-burgundy-deep: #805466 !important;
+  --color-gold: #D6AD68 !important;
+  --color-gold-bronze: #805466 !important;
+  --color-gold-soft: rgba(214,173,104,.38) !important;
+  --color-gold-hairline: rgba(128,84,102,.28) !important;
+  --color-bronze-hairline: rgba(128,84,102,.30) !important;
+  --color-ivory: #482D3A !important;
+  --color-ivory-muted: rgba(72,45,58,.82) !important;
+  --color-ivory-subtle: rgba(72,45,58,.64) !important;
+  --shadow-cinema: 0 22px 60px -22px rgba(72,45,58,.25) !important;
+  --shadow-gold-glow: 0 0 30px -10px rgba(214,173,104,.28) !important;
+}
+html, body, #root, main, .cinema-shell {
+  color-scheme: light !important;
+  background: #D99A9E !important;
+  color: #482D3A !important;
+}
+.cinema-shell {
+  background: linear-gradient(145deg,#D99A9E 0%,#E8B8B5 48%,#C98B91 100%) !important;
+}
+.opening-section,.surprise-section,.childhood-section,.way-section,
+.our-story-section,.cubic-section,.cubic-section.is-immersive,.finale-night-section {
+  color: #482D3A !important;
+  border-color: rgba(128,84,102,.24) !important;
+}
+.opening-section {
+  background:
+    radial-gradient(ellipse at 50% 36%,rgba(240,205,187,.82) 0%,rgba(232,184,181,.28) 43%,transparent 72%),
+    linear-gradient(145deg,#D99A9E 0%,#E8B8B5 56%,#C98B91 100%) !important;
+}
+.surprise-section {
+  background:
+    radial-gradient(ellipse at 50% 42%,rgba(240,205,187,.62),transparent 68%),
+    linear-gradient(160deg,#C98B91 0%,#D99A9E 54%,#E8B8B5 100%) !important;
+}
+.childhood-section {
+  background:
+    radial-gradient(ellipse at 50% 42%,rgba(240,205,187,.72),transparent 70%),
+    linear-gradient(145deg,#E8B8B5 0%,#D99A9E 58%,#C98B91 100%) !important;
+}
+.way-section {
+  background:
+    radial-gradient(ellipse at 50% 42%,rgba(240,205,187,.58),transparent 68%),
+    linear-gradient(145deg,#D99A9E 0%,#E8B8B5 52%,#B98289 100%) !important;
+}
+.our-story-section,.our-story-section .story-backdrop {
+  background:
+    radial-gradient(ellipse at 50% 44%,rgba(240,205,187,.56),transparent 68%),
+    linear-gradient(160deg,#C98B91 0%,#D99A9E 52%,#E8B8B5 100%) !important;
+}
+.cubic-section,.cubic-section.is-immersive {
+  background:
+    radial-gradient(ellipse at 50% 42%,rgba(214,173,104,.25),transparent 66%),
+    linear-gradient(145deg,#E8B8B5 0%,#D99A9E 55%,#C98B91 100%) !important;
+}
+.finale-night-section {
+  background:
+    radial-gradient(ellipse at 50% 30%,rgba(214,173,104,.28),transparent 60%),
+    linear-gradient(160deg,#805466 0%,#70485B 52%,#563747 100%) !important;
+}
+.cinema-lighting,.surprise-lighting,.vintage-lighting,.way-ambient-lighting,
+.story-backdrop,.cubic-ambient-lighting {
+  background: radial-gradient(ellipse at 50% 42%,rgba(240,205,187,.30),transparent 66%) !important;
+}
+.finale-night-glow,.finale-moon-halo {
+  background: radial-gradient(circle,rgba(214,173,104,.22) 0%,rgba(217,154,158,.12) 40%,transparent 72%) !important;
+}
+h1,h2,h3,.intro-heading,.section-heading,.childhood-title,.way-title,
+.story-title,.cubic-title {
+  color: #482D3A !important;
+}
+.intro-label,.section-eyebrow,.vintage-eyebrow,.childhood-counter,
+.intro-name,.intro-rule,.finale-night-signature,.finale-tamil-signature {
+  color: #805466 !important;
+}
+.intro-supporting,.envelope-prompt,.finale-night-message {
+  color: rgba(72,45,58,.84) !important;
+}
+.btn-gold-outline,.btn-wine-outline,.btn-vintage-outline {
+  background: rgba(128,84,102,.12) !important;
+  color: #482D3A !important;
+  border-color: #D6AD68 !important;
+}
+.btn-gold-outline:hover,.btn-wine-outline:hover,.btn-vintage-outline:hover {
+  background: #D6AD68 !important;
+  color: #482D3A !important;
+}
+.childhood-frame,.solo-memory-frame,.story-memory-frame,.cubic-photo-frame {
+  background: linear-gradient(145deg,#F0CDBB 0%,#E8B8B5 100%) !important;
+  border-color: rgba(128,84,102,.42) !important;
+  box-shadow: 0 16px 42px rgba(72,45,58,.22) !important;
+}
+.envelope-pocket-back {
+  background: linear-gradient(145deg,#F0CDBB 0%,#E8B8B5 55%,#D99A9E 100%) !important;
+  border-color: rgba(214,173,104,.7) !important;
+  box-shadow: 0 18px 48px rgba(72,45,58,.22) !important;
+}
+.envelope-fold-left { background: linear-gradient(125deg,#B96C7A,#C98B91) !important; }
+.envelope-fold-right { background: linear-gradient(235deg,#D99A9E,#B96C7A) !important; }
+.envelope-fold-bottom { background: linear-gradient(0deg,#E8B8B5,#F0CDBB) !important; }
+.envelope-flap-face { background: linear-gradient(180deg,#F0CDBB,#E8B8B5) !important; }
+.revealed-card {
+  background: linear-gradient(150deg,#F0CDBB 0%,#E8B8B5 100%) !important;
+  color: #482D3A !important;
+  border-color: rgba(214,173,104,.7) !important;
+  box-shadow: 0 18px 48px rgba(72,45,58,.22) !important;
+}
+.revealed-card :is(h1,h2,h3,p,span) { color: #482D3A !important; }
+.finale-night-inner {
+  background: linear-gradient(150deg,rgba(240,205,187,.97),rgba(232,184,181,.98)) !important;
+  border-color: rgba(214,173,104,.78) !important;
+  box-shadow: 0 20px 54px rgba(30,16,28,.28) !important;
+}
+.finale-night-heading,.finale-night-message { color: #482D3A !important; }
+.finale-night-signature,.finale-tamil-signature { color: #805466 !important; text-shadow: none !important; }
+.finale-gold-line { background: linear-gradient(90deg,transparent,#D6AD68,#F0CDBB,#D6AD68,transparent) !important; }
+.music-player {
+  background: rgba(72,45,58,.94) !important;
+  border-color: rgba(214,173,104,.7) !important;
+}
+.music-player :is(.music-title,.music-status,.music-mute-btn) { color: #F0CDBB !important; }
+.music-toggle-btn { background: #805466 !important; color: #F0CDBB !important; border-color: #D6AD68 !important; }
+.night-star { background: #F0CDBB !important; box-shadow: 0 0 12px rgba(214,173,104,.75) !important; }
