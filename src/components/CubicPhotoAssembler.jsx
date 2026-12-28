@@ -153,9 +153,9 @@ export function CubicPhotoAssembler({ src, width, height, onAssembled }) {
     onAssembledRef.current = onAssembled;
   }, [onAssembled]);
 
-  const [useFallback, setUseFallback] = useState(
-    () => Boolean(prefersReducedMotion) || !canUseWebGL(),
-  );
+  // Keep the 3D cube reveal enabled whenever WebGL is available.
+  // Reduced-motion preference shortens the reveal; it must not remove the cube effect.
+  const [useFallback, setUseFallback] = useState(() => !canUseWebGL());
 
   useEffect(() => {
     if (useFallback) return undefined;
@@ -364,8 +364,8 @@ export function CubicPhotoAssembler({ src, width, height, onAssembled }) {
         scene.add(mesh);
 
         const dummy = new THREE.Object3D();
-        const travelSeconds = 2.65;
-        const maxDelay = 1.37;
+        const travelSeconds = prefersReducedMotion ? 1.25 : 2.65;
+        const maxDelay = prefersReducedMotion ? 0.35 : 1.37;
         const totalSeconds = travelSeconds + maxDelay;
         let startTime = null;
 
