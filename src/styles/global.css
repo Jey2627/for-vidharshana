@@ -2156,3 +2156,108 @@ a[aria-label*="back" i] {
     scroll-behavior: auto !important;
   }
 }
+
+
+/* FINAL SITE-WIDE MIDNIGHT LUXURY BACKGROUND OVERRIDES */
+:root {
+  --bg-primary: #0C0A0B !important;
+  --bg-secondary: #171214 !important;
+  --bg-tertiary: #21191B !important;
+  --accent-gold: #D6B77A !important;
+  --text-primary: #F8F1E7 !important;
+  --accent-bronze: #A87952 !important;
+}
+
+html,
+body,
+#root,
+.cinema-shell,
+main {
+  background-color: #0C0A0B !important;
+  color: #F8F1E7;
+}
+
+.opening-section,
+.surprise-section,
+.childhood-section,
+.way-section,
+.our-story-section,
+.cubic-section,
+.cubic-section.is-immersive,
+.finale-night-section {
+  background-color: #0C0A0B !important;
+  color: #F8F1E7;
+}
+
+/* Opening: near-black with a restrained champagne spotlight. */
+.opening-section {
+  background-image:
+    radial-gradient(ellipse at 50% 43%, rgba(214, 183, 122, 0.10) 0%, rgba(33, 25, 27, 0.48) 32%, transparent 68%),
+    linear-gradient(180deg, #0C0A0B 0%, #100D0E 52%, #0C0A0B 100%) !important;
+}
+
+/* Envelope: deep charcoal with a soft warm centre. */
+.surprise-section {
+  background-image:
+    radial-gradient(ellipse at 50% 48%, rgba(33, 25, 27, 0.92) 0%, #171214 42%, #0C0A0B 82%) !important;
+}
+
+/* Little Vidhu: dark vintage warmth, not a bright brown panel. */
+.childhood-section {
+  background-image:
+    radial-gradient(ellipse at 50% 44%, rgba(168, 121, 82, 0.13) 0%, rgba(33, 25, 27, 0.68) 34%, transparent 72%),
+    linear-gradient(180deg, #0C0A0B 0%, #171214 52%, #0C0A0B 100%) !important;
+}
+
+/* The Way I See You: midnight black and champagne glow. */
+.way-section {
+  background-image:
+    radial-gradient(ellipse at 50% 42%, rgba(214, 183, 122, 0.09) 0%, rgba(23, 18, 20, 0.72) 38%, transparent 72%),
+    linear-gradient(180deg, #0C0A0B 0%, #111011 52%, #0C0A0B 100%) !important;
+}
+
+/* Our Story: cinematic editorial black with subtle gold ambience. */
+.our-story-section {
+  background-image:
+    radial-gradient(ellipse at 50% 46%, rgba(214, 183, 122, 0.075) 0%, rgba(23, 18, 20, 0.58) 38%, transparent 74%),
+    linear-gradient(180deg, #0C0A0B 0%, #171214 50%, #0C0A0B 100%) !important;
+}
+
+.our-story-section .story-backdrop {
+  background:
+    radial-gradient(ellipse at 50% 44%, rgba(214, 183, 122, 0.075) 0%, transparent 64%),
+    linear-gradient(180deg, #0C0A0B 0%, #171214 52%, #0C0A0B 100%) !important;
+}
+
+.our-story-section.is-minimal-scene .story-backdrop {
+  background:
+    radial-gradient(ellipse at 50% 50%, rgba(214, 183, 122, 0.045) 0%, transparent 62%),
+    #0C0A0B !important;
+}
+
+/* Cubic Moment: immersive black stage with a quiet gold halo. */
+.cubic-section,
+.cubic-section.is-immersive {
+  background-image:
+    radial-gradient(ellipse at 50% 42%, rgba(214, 183, 122, 0.085) 0%, rgba(23, 18, 20, 0.60) 34%, transparent 72%),
+    linear-gradient(180deg, #0C0A0B 0%, #100D0E 52%, #0C0A0B 100%) !important;
+}
+
+/* Dreamy Night: black night sky, restrained champagne moonlight. */
+.finale-night-section {
+  background-image:
+    radial-gradient(ellipse at 50% 36%, rgba(214, 183, 122, 0.11) 0%, rgba(23, 18, 20, 0.42) 30%, transparent 68%),
+    linear-gradient(180deg, #090809 0%, #0C0A0B 55%, #100D0E 100%) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .opening-section,
+  .surprise-section,
+  .childhood-section,
+  .way-section,
+  .our-story-section,
+  .cubic-section,
+  .finale-night-section {
+    scroll-behavior: auto;
+  }
+}
