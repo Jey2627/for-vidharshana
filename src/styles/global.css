@@ -2396,3 +2396,62 @@ html, body, #root, .cinema-shell, main {
 }
 
 /* Preserve existing font families, sizes, weights, spacing and animations. */
+
+
+/* VISUAL FIX: keep the envelope folds and finale card within the light theme. */
+.surprise-section .envelope-pocket-back {
+  background: linear-gradient(145deg, #F9EDE7 0%, #F5E8D8 58%, #FFF8F0 100%) !important;
+  border-color: rgba(198, 164, 106, 0.42) !important;
+  box-shadow: 0 18px 48px rgba(103, 73, 66, 0.14) !important;
+}
+
+.surprise-section .envelope-fold-left {
+  background: linear-gradient(125deg, #EBCFD5 0%, #D9A6B0 100%) !important;
+}
+
+.surprise-section .envelope-fold-right {
+  background: linear-gradient(235deg, #F1DDE0 0%, #D9A6B0 100%) !important;
+}
+
+.surprise-section .envelope-fold-bottom {
+  background: linear-gradient(0deg, #F5E8D8 0%, #F4DCE2 100%) !important;
+  border-color: rgba(198, 164, 106, 0.36) !important;
+}
+
+.surprise-section .envelope-flap-face {
+  background: linear-gradient(180deg, #FFF8F0 0%, #F4DCE2 100%) !important;
+  box-shadow: 0 10px 25px rgba(103, 73, 66, 0.12) !important;
+}
+
+.surprise-section .envelope-flap-face::after {
+  background: rgba(198, 164, 106, 0.5) !important;
+}
+
+.surprise-section .revealed-card {
+  background: linear-gradient(155deg, #FFF8F0 0%, #F5E8D8 100%) !important;
+  color: #493832 !important;
+  border-color: rgba(198, 164, 106, 0.42) !important;
+  box-shadow: 0 18px 48px rgba(103, 73, 66, 0.14) !important;
+}
+
+.finale-night-section .finale-night-inner {
+  background: linear-gradient(155deg, rgba(255, 248, 240, 0.96) 0%, rgba(245, 232, 216, 0.98) 100%) !important;
+  border-color: rgba(198, 164, 106, 0.42) !important;
+  box-shadow: 0 18px 52px rgba(103, 73, 66, 0.15) !important;
+}
+
+.finale-night-section .finale-night-heading,
+.finale-night-section .finale-night-message {
+  color: #493832 !important;
+}
+
+.finale-night-section .finale-night-signature,
+.finale-night-section .finale-tamil-signature {
+  color: #9B6B63 !important;
+  text-shadow: none !important;
+}
+
+.finale-night-section .finale-gold-line {
+  background: linear-gradient(90deg, transparent 0%, #C6A46A 25%, #E8CFA0 50%, #C6A46A 75%, transparent 100%) !important;
+  box-shadow: 0 0 14px rgba(198, 164, 106, 0.2) !important;
+}
