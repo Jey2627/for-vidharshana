@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { AnimatePresence, motion as Motion, useReducedMotion } from 'framer-motion';
-import { ArrowRight, RotateCcw } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { DialogueLine } from '../components/DialogueLine';
 import { StoryMemoryFrame } from '../components/StoryMemoryFrame';
 
@@ -123,7 +123,7 @@ function GrandStoryDialogue({ photo, onComplete }) {
   );
 }
 
-function StoryFinalReveal({ finalPhoto, finalTransition, onContinueToLetter, onReplay }) {
+function StoryFinalReveal({ finalPhoto, finalTransition, onContinueToLetter }) {
   const prefersReducedMotion = useReducedMotion();
   const [revealLine, setRevealLine] = useState(Boolean(prefersReducedMotion));
 
@@ -212,14 +212,6 @@ function StoryFinalReveal({ finalPhoto, finalTransition, onContinueToLetter, onR
                 <ArrowRight size={15} strokeWidth={1.5} aria-hidden="true" />
               </button>
 
-              <button
-                type="button"
-                className="story-replay-link"
-                onClick={onReplay}
-              >
-                <RotateCcw size={13} strokeWidth={1.5} aria-hidden="true" />
-                <span>{finalTransition.replayLabel}</span>
-              </button>
             </Motion.div>
           </>
         )}
@@ -262,11 +254,6 @@ export function OurStorySection({ content, onContinueToLetter }) {
   const handleContinue = () => {
     setDialogueDone(false);
     setStepIndex((prev) => Math.min(prev + 1, photos.length));
-  };
-
-  const handleReplay = () => {
-    setDialogueDone(false);
-    setStepIndex(0);
   };
 
   const isMinimalScene = activePhoto?.mood === 'minimal-intimate';
@@ -313,17 +300,6 @@ export function OurStorySection({ content, onContinueToLetter }) {
               <span className="story-counter" aria-label={`Memory ${stepIndex + 1} of ${photos.length}`}>
                 0{stepIndex + 1} / 0{photos.length}
               </span>
-            )}
-            {stepIndex > 0 && !isTransitionStage && (
-              <button
-                type="button"
-                className="story-replay-btn"
-                onClick={handleReplay}
-                aria-label="Replay Our Story from the beginning"
-              >
-                <RotateCcw size={13} strokeWidth={1.6} aria-hidden="true" />
-                <span>{content.replayLabel}</span>
-              </button>
             )}
           </div>
         </header>
@@ -384,7 +360,6 @@ export function OurStorySection({ content, onContinueToLetter }) {
               finalPhoto={finalPhoto}
               finalTransition={content.finalTransition}
               onContinueToLetter={onContinueToLetter}
-              onReplay={handleReplay}
             />
           )}
         </div>
