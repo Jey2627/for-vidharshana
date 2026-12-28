@@ -37,7 +37,7 @@ export function Envelope({ content, onLetsBegin }) {
         {stage !== 'revealed' ? (
           <motion.div
             key="burgundy-envelope"
-            className="envelope-wrapper"
+            className="envelope-wrapper reference-envelope"
             initial={prefersReducedMotion ? { opacity: 1 } : { opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.35 }}
