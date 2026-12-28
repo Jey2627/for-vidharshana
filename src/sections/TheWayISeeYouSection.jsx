@@ -1,5 +1,5 @@
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
-import { ArrowDown, RotateCcw } from 'lucide-react';
+import { ArrowDown } from 'lucide-react';
 import { useCallback, useEffect, useState } from 'react';
 import { DialogueLine } from '../components/DialogueLine';
 import { SoloMemoryFrame } from '../components/SoloMemoryFrame';
@@ -18,7 +18,6 @@ export function TheWayISeeYouSection({ content, onContinueToFinale }) {
   const prefersReducedMotion = useReducedMotion();
   const [stepIndex, setStepIndex] = useState(0); // 0..4 = 5 photos, 5 = final reveal
   const [dialogueDone, setDialogueDone] = useState(false);
-  const [replayCount, setReplayCount] = useState(0);
   const [revealStage, setRevealStage] = useState(0);
 
   const totalPhotos = content.photos.length;
@@ -68,13 +67,6 @@ export function TheWayISeeYouSection({ content, onContinueToFinale }) {
     setStepIndex((prev) => Math.min(prev + 1, totalPhotos));
   };
 
-  const handleReplay = () => {
-    setDialogueDone(false);
-    setRevealStage(0);
-    setStepIndex(0);
-    setReplayCount((c) => c + 1);
-  };
-
   return (
     <section
       id="the-way-i-see-you"
@@ -118,16 +110,6 @@ export function TheWayISeeYouSection({ content, onContinueToFinale }) {
               >
                 0{stepIndex + 1} / 0{totalPhotos}
               </span>
-              {stepIndex > 0 && (
-                <button
-                  type="button"
-                  className="chapter-replay-link"
-                  onClick={handleReplay}
-                >
-                  <RotateCcw size={12} aria-hidden="true" />
-                  <span>{content.replayLabel}</span>
-                </button>
-              )}
             </div>
           )}
         </header>
@@ -136,7 +118,7 @@ export function TheWayISeeYouSection({ content, onContinueToFinale }) {
           <AnimatePresence mode="wait">
             {!isFinalReveal && currentPhoto ? (
               <motion.div
-                key={`${currentPhoto.id}-${replayCount}`}
+                key={currentPhoto.id}
                 className="way-scene"
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
@@ -149,7 +131,7 @@ export function TheWayISeeYouSection({ content, onContinueToFinale }) {
 
                 <div className="way-dialogue-box">
                   <DialogueLine
-                    key={`way-dialogue-${currentPhoto.id}-${replayCount}`}
+                    key={`way-dialogue-${currentPhoto.id}`}
                     photo={currentPhoto}
                     onComplete={handleDialogueComplete}
                     className={`way-dialogue mood-${currentPhoto.mood}`}
@@ -237,14 +219,6 @@ export function TheWayISeeYouSection({ content, onContinueToFinale }) {
                         >
                           <span>{content.finalReveal.nextCtaLabel}</span>
                           <ArrowDown size={14} aria-hidden="true" />
-                        </button>
-                        <button
-                          type="button"
-                          className="chapter-replay-link"
-                          onClick={handleReplay}
-                        >
-                          <RotateCcw size={13} aria-hidden="true" />
-                          <span>{content.finalReveal.replayLabel}</span>
                         </button>
                       </div>
                     </motion.div>
