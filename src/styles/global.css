@@ -2058,3 +2058,101 @@
     }
   }
 }
+
+
+
+/* FINAL LIVE THEME OVERRIDE — MIDNIGHT NIGHT SKY */
+:root {
+  --bg-primary: #08090B;
+  --bg-secondary: #11110F;
+  --bg-tertiary: #1A1712;
+  --accent-gold: #D6B77A;
+  --text-primary: #F8F1E7;
+  --accent-bronze: #A87952;
+}
+
+html,
+body,
+#root,
+.cinema-shell {
+  min-height: 100%;
+  background-color: #08090B !important;
+  color: #F8F1E7;
+}
+
+.cinema-shell {
+  background-image:
+    radial-gradient(ellipse at 50% 8%, rgba(214, 183, 122, 0.075), transparent 42%),
+    linear-gradient(180deg, #08090B 0%, #0D0D0C 48%, #08090B 100%) !important;
+}
+
+.opening-section,
+.surprise-section,
+.childhood-section,
+.way-section,
+.our-story-section,
+.cubic-section,
+.finale-night-section {
+  background-color: #08090B !important;
+  background-image:
+    radial-gradient(1px 1px at 9% 17%, rgba(248, 241, 231, 0.48) 0, transparent 100%),
+    radial-gradient(1px 1px at 23% 73%, rgba(214, 183, 122, 0.38) 0, transparent 100%),
+    radial-gradient(1.2px 1.2px at 41% 26%, rgba(248, 241, 231, 0.34) 0, transparent 100%),
+    radial-gradient(1px 1px at 68% 16%, rgba(214, 183, 122, 0.42) 0, transparent 100%),
+    radial-gradient(1px 1px at 84% 61%, rgba(248, 241, 231, 0.32) 0, transparent 100%),
+    radial-gradient(ellipse at 50% 46%, rgba(214, 183, 122, 0.065), transparent 54%),
+    linear-gradient(180deg, #08090B 0%, #10100F 52%, #08090B 100%) !important;
+  background-repeat: no-repeat !important;
+  color: #F8F1E7;
+}
+
+.cinema-lighting,
+.surprise-lighting,
+.vintage-lighting,
+.way-ambient-lighting,
+.story-backdrop,
+.cubic-ambient-lighting,
+.finale-moon-halo,
+.finale-night-glow {
+  background:
+    radial-gradient(ellipse at 50% 42%, rgba(214, 183, 122, 0.075), transparent 58%) !important;
+  pointer-events: none;
+}
+
+.film-grain {
+  opacity: 0.018;
+}
+
+/* Remove all chapter replay controls; keep forward navigation and music controls. */
+.story-replay-btn,
+.story-replay-link,
+.chapter-replay-link,
+.vintage-link-btn,
+button[aria-label*="replay" i],
+a[aria-label*="replay" i] {
+  display: none !important;
+}
+
+/* Safety net for any legacy return/back navigation controls. */
+.return-btn,
+.return-button,
+.back-btn,
+.back-button,
+button[aria-label*="return" i],
+a[aria-label*="return" i],
+button[aria-label*="back" i],
+a[aria-label*="back" i] {
+  display: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .finale-night-section *,
+  .opening-section *,
+  .surprise-section *,
+  .childhood-section *,
+  .way-section *,
+  .our-story-section *,
+  .cubic-section * {
+    scroll-behavior: auto !important;
+  }
+}
