@@ -59,7 +59,7 @@ export function Envelope({ content, onLetsBegin }) {
               whileTap={
                 stage === 'sealed' && !prefersReducedMotion ? { scale: 0.99 } : undefined
               }
-              aria-label="Open burgundy birthday envelope"
+              aria-label="Tap the V wax seal to open your birthday letter"
             >
               <div className="envelope-pocket-back">
                 <div className="envelope-fold-left" aria-hidden="true" />
@@ -90,6 +90,7 @@ export function Envelope({ content, onLetsBegin }) {
                   transition={{ duration: 0.35, ease: 'easeOut' }}
                 >
                   <span className="wax-seal-monogram">{content.sealInitial}</span>
+                  <span className="wax-seal-heart" aria-hidden="true">♡</span>
                 </motion.div>
               </div>
             </motion.button>
